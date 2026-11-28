@@ -2,7 +2,7 @@
 
 **Software Developer · AI-Assisted Development · iOS (Swift/SwiftUI)** — based in Istanbul.
 
-I spent years in analytical chemistry labs working with GC-MS, HPLC and LC-MS/MS, and I hold a degree in Management Information Systems. Today I build apps: I take a real need, turn it into a working prototype fast with AI-assisted development (Claude Code, Cursor, Copilot), and keep going until it ships.
+I spent years in analytical chemistry labs working with GC-MS, HPLC and LC-MS/MS, and I hold a degree in Management Information Systems. Today I build apps: I take a real need, turn it into a working prototype fast with AI-assisted development, and keep going until it ships.
 
 🌐 [faikkobakoglu.com](https://faikkobakoglu.com) · 💼 [LinkedIn](https://www.linkedin.com/in/faik-kobakoglu) · ✉️ [hello@faikkobakoglu.com](mailto:hello@faikkobakoglu.com)
 
